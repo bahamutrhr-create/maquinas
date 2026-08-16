@@ -6,7 +6,7 @@
 // continuar testando o layout sem depender da planilha.
 
 const CONFIG = {
-  API_URL: "https://script.google.com/macros/s/AKfycbyoFCCPEUP3ccJGEu-3xphOZxBgEz0Ax3N-157MciVzp6sxTJYzQtVF6JXiPNgQPPfP/exec",
+  API_URL: "https://script.google.com/macros/s/AKfycbwScCDRBzWevk1Ie-HUJEgE4eClwVJGDcWRuYgZi-XksyesrFaQLfyqd4lsX0z2NeH9/exec",
 
   // Opcional: cole aqui uma chave da Google Maps JavaScript API para usar o
   // Google Maps de verdade na aba "MAPA" (precisa de projeto no Google Cloud
